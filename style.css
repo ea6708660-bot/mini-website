@@ -1,0 +1,151 @@
+/* ===== Saqib Mini Website - style.css ===== */
+
+:root {
+  --navy: #1e3a8a;
+  --teal: #0d9488;
+  --light: #f3f4f6;
+  --text: #1f2937;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+  background: var(--navy);
+  padding: 16px 0;
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: var(--white);
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 20px;
+  padding-bottom: 4px;
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a.active {
+  border-bottom: 2px solid var(--teal);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--navy), var(--teal));
+  color: var(--white);
+  text-align: center;
+  padding: 80px 0;
+}
+
+.hero.small {
+  padding: 50px 0;
+}
+
+.hero h2 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  margin-bottom: 24px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--white);
+  color: var(--navy);
+  padding: 10px 24px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: var(--teal);
+  color: var(--white);
+}
+
+/* Content */
+.content {
+  background: var(--white);
+  margin-top: 30px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.content h2,
+.content h3 {
+  color: var(--navy);
+  margin: 16px 0 8px;
+}
+
+.content ul {
+  margin-left: 24px;
+}
+
+/* Color swatches */
+.colors {
+  list-style: none;
+  margin-left: 0 !important;
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  margin-right: 8px;
+  vertical-align: middle;
+  border: 1px solid #ccc;
+}
+
+.swatch.navy  { background: var(--navy); }
+.swatch.teal  { background: var(--teal); }
+.swatch.light { background: var(--light); }
+
+/* Secret section (holds hidden HTML comment) */
+.secret {
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+
+/* Footer */
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  text-align: center;
+  padding: 16px 0;
+  margin-top: 40px;
+}
